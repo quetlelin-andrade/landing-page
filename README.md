@@ -31,3 +31,6 @@ landing-page/
 
 ## Autora
 Quetlelin Andrade · [github.com/quetlelin-andrade](https://github.com/quetlelin-andrade)
+
+## Próximos passos
+- Adicionar imagens aos cards dos projetos
