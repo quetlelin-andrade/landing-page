@@ -1,0 +1,367 @@
+/* Fontes: Cormorant Garamond (nome e títulos), Inter (texto) e JetBrains Mono (etiquetas e código) */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ---------- Cores (as mesmas da logo) ---------- */
+:root {
+    --fundo: #0e0b07;
+    --fundo-cartao: #17130d;
+    --borda: #2b241a;
+    --dourado: #d8b98a;
+    --dourado-escuro: #9a7a4a;
+    --texto: #e9e1d5;
+    --texto-suave: #a39886;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --mono: "JetBrains Mono", Consolas, monospace;
+}
+
+html {
+    scroll-behavior: smooth;   /* deslocamento suave ao clicar nos links do menu */
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: "Inter", system-ui, sans-serif;
+    line-height: 1.7;
+}
+
+section {
+    scroll-margin-top: 90px;   /* o menu fixo não tapa o título da secção */
+}
+
+a {
+    color: var(--dourado);
+}
+
+/* ---------- Menu ---------- */
+.menu {
+    background-color: rgba(14, 11, 7, 0.95);
+    border-bottom: 1px solid var(--borda);
+    padding: 14px 0;
+}
+
+.marca {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    color: var(--texto);
+}
+
+.marca em {
+    color: var(--dourado);
+}
+
+.menu .nav-link {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--texto-suave);
+    margin: 0 8px;
+}
+
+.menu .nav-link:hover {
+    color: var(--dourado);
+}
+
+/* ---------- Botões ---------- */
+.btn-dourado,
+.btn-contorno {
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    border-radius: 0;
+    padding: 12px 26px;
+}
+
+.btn-dourado {
+    background-color: var(--dourado);
+    color: var(--fundo);
+    border: 1px solid var(--dourado);
+}
+
+.btn-dourado:hover {
+    background-color: transparent;
+    color: var(--dourado);
+    border-color: var(--dourado);
+}
+
+.btn-contorno {
+    background-color: transparent;
+    color: var(--texto);
+    border: 1px solid var(--borda);
+}
+
+.btn-contorno:hover {
+    border-color: var(--dourado);
+    color: var(--dourado);
+}
+
+/* ---------- Cabeçalho (destaque) ---------- */
+.destaque {
+    padding: 90px 0 100px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.etiqueta-topo,
+.area,
+.rotulo {
+    font-family: var(--mono);
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.8rem;
+    color: var(--texto-suave);
+}
+
+.etiqueta-topo .linha {
+    display: inline-block;
+    width: 40px;
+    height: 1px;
+    background-color: var(--texto-suave);
+    vertical-align: middle;
+    margin-right: 12px;
+}
+
+.nome {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(3.5rem, 9vw, 6rem);
+    line-height: 0.95;
+    margin: 24px 0 20px;
+}
+
+.nome em {
+    color: var(--dourado);
+}
+
+.intro {
+    font-size: 1.15rem;
+    color: var(--texto);
+    max-width: 480px;
+    margin-top: 24px;
+}
+
+/* Janela de código */
+.janela-codigo {
+    background-color: var(--fundo-cartao);
+    border: 1px solid var(--borda);
+    padding: 22px 26px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.pontos {
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.pontos span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 6px;
+    background-color: #ff5f57;
+}
+
+.pontos span:nth-child(2) { background-color: #febc2e; }
+.pontos span:nth-child(3) { background-color: #28c840; }
+
+.janela-codigo pre {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 0.9rem;
+    line-height: 1.9;
+    color: var(--texto-suave);
+    white-space: pre-wrap;
+}
+
+.c-comentario { color: #6f665a; }
+.c-chave      { color: #e8836b; }
+.c-nome       { color: #7fb4e8; }
+.c-prop       { color: #c9a0e8; }
+.c-texto      { color: var(--dourado); }
+.c-valor      { color: #7ccf8a; }
+
+/* ---------- Secções ---------- */
+.secao {
+    padding: 90px 0 30px;
+}
+
+.secao h2 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.2rem, 5vw, 3rem);
+    margin-bottom: 8px;
+}
+
+.rotulo {
+    color: var(--dourado);
+    margin-bottom: 6px;
+}
+
+.nota {
+    color: var(--texto-suave);
+    max-width: 640px;
+}
+
+.texto {
+    font-size: 1.1rem;
+}
+
+.logo-grande {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* ---------- Cartões ---------- */
+.cartao {
+    background-color: var(--fundo-cartao);
+    border: 1px solid var(--borda);
+    padding: 26px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.cartao:hover {
+    border-color: var(--dourado-escuro);
+    transform: translateY(-4px);
+}
+
+.cartao h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.cartao p {
+    color: var(--texto-suave);
+}
+
+.titulo-grupo {
+    color: var(--dourado);
+}
+
+.icone {
+    font-family: var(--mono);
+    font-size: 1.5rem;
+    color: var(--dourado);
+    margin-bottom: 8px;
+}
+
+.destaque-texto {
+    color: var(--texto);
+    font-weight: 600;
+}
+
+.chip {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--dourado);
+    background-color: rgba(216, 185, 138, 0.08);
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+    padding: 4px 12px;
+    margin: 0 6px 8px 0;
+}
+
+/* Ícones das tecnologias */
+.icones-tec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 34px;
+    margin-top: 50px;
+    font-size: 2.6rem;
+    color: var(--texto-suave);
+}
+
+.icones-tec i:hover {
+    color: var(--dourado);
+}
+
+/* ---------- Formulário ---------- */
+.formulario {
+    max-width: 720px;
+    margin-top: 24px;
+}
+
+.formulario .form-label {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--texto-suave);
+}
+
+.formulario .form-control {
+    background-color: var(--fundo-cartao);
+    border: 1px solid var(--borda);
+    border-radius: 0;
+    color: var(--texto);
+}
+
+.formulario .form-control:focus {
+    border-color: var(--dourado);
+    box-shadow: none;
+}
+
+/* ---------- Rodapé ---------- */
+.rodape {
+    margin-top: 90px;
+    padding: 30px 0;
+    border-top: 1px solid var(--borda);
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--texto-suave);
+}
+
+.rodape a {
+    text-decoration: none;
+}
+
+/* ---------- Botão voltar ao topo ---------- */
+.btn-topo {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 46px;
+    height: 46px;
+    border: 1px solid var(--dourado);
+    border-radius: 50%;
+    background-color: var(--fundo);
+    color: var(--dourado);
+    font-size: 1.3rem;
+    text-align: center;
+    line-height: 44px;
+    text-decoration: none;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.btn-topo.visivel {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ---------- Telemóvel ---------- */
+@media (max-width: 576px) {
+    .destaque {
+        padding: 50px 0 60px;
+    }
+
+    .secao {
+        padding-top: 60px;
+    }
+
+    .cartao {
+        padding: 20px;
+    }
+}
+
+/* Mensagens do formulário (classes aplicadas pelo js/script.js) */
+.erro    { color: #e8836b; }
+.sucesso { color: #7ccf8a; }

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Quetlelin Andrade: programação web, Python, SQL e automação de processos.">
+    <title>Portfólio Digital | Quetlelin Andrade</title>
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- 1º o Bootstrap, depois os ícones das tecnologias e, por fim, o nosso CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.18.0/devicon.min.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body id="topo">
+
+    <!-- ========== MENU (navbar do Bootstrap) ========== -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#topo">
+                <img src="./images/logo-mini.png" alt="Logótipo de Quetlelin Andrade" width="38" height="38">
+                <span class="marca">Quetlelin <em>Andrade</em></span>
+            </a>
+
+            <!-- Botão "hambúrguer": aparece no telemóvel e abre o menu (usa o JavaScript do Bootstrap) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal"
+                    aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir o menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu-principal">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#automacao">Automação</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#competencias">Competências</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#colaboracao">Colaboração</a></li>
+                </ul>
+                <a href="#contacto" class="btn btn-dourado">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== CABEÇALHO (destaque inicial, dividido em 2 colunas) ========== -->
+    <header class="destaque">
+        <div class="container">
+            <div class="row align-items-center gy-5 gx-lg-5">
+
+                <!-- Coluna da esquerda: apresentação -->
+                <div class="col-12 col-lg-6">
+                    <p class="etiqueta-topo"><span class="linha"></span>Disponível para oportunidades · Portugal</p>
+                    <h1 class="nome">Quetlelin<br><em>Andrade.</em></h1>
+                    <p class="area">Programação Web · Python · SQL</p>
+                    <p class="intro">Transformo tarefas repetitivas e dados dispersos em soluções simples,
+                    com código organizado e páginas fáceis de usar.</p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="#projetos" class="btn btn-dourado btn-lg">Ver projetos &rarr;</a>
+                        <a href="#contacto" class="btn btn-contorno btn-lg">Falar comigo</a>
+                    </div>
+                </div>
+
+                <!-- Coluna da direita: "janela" de código -->
+                <div class="col-12 col-lg-6">
+                    <div class="janela-codigo">
+                        <div class="pontos"><span></span><span></span><span></span></div>
+<pre><code><span class="c-comentario">// a construir a web, uma linha de cada vez</span>
+<span class="c-chave">const</span> <span class="c-nome">quet</span> = {
+  <span class="c-prop">nome</span>: <span class="c-texto">'Quetlelin Andrade'</span>,
+  <span class="c-prop">skills</span>: [<span class="c-texto">'HTML'</span>, <span class="c-texto">'CSS'</span>, <span class="c-texto">'JS'</span>, <span class="c-texto">'Python'</span>, <span class="c-texto">'SQL'</span>],
+  <span class="c-prop">aAprender</span>: <span class="c-valor">true</span>,
+  <span class="c-prop">origem</span>: <span class="c-texto">'Brasil → Portugal'</span>
+}</code></pre>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- ========== SOBRE MIM ========== -->
+        <section id="sobre" class="secao">
+            <p class="rotulo">01 · Sobre mim</p>
+            <h2>Quem sou</h2>
+
+            <div class="row align-items-center g-4 mt-2">
+                <div class="col-12 col-md-5 text-center">
+                    <img src="./images/logo-grande.png" alt="Logótipo grande do portfólio de Quetlelin Andrade"
+                         class="img-fluid logo-grande">
+                </div>
+                <div class="col-12 col-md-7 texto">
+                    <p>Olá, sou a Quet! Estou a fazer a transição para a tecnologia e a desenvolver competências
+                    em HTML, CSS, JavaScript, Python e SQL — e descobri que gosto muito de trabalhar com dados.</p>
+                    <p>Venho da área da educação. Essa experiência ensinou-me a olhar para os processos do dia a dia
+                    e a perguntar: <em>“isto podia ser automático?”</em>. É aí que a programação entra: transformar
+                    tarefas repetitivas e dados dispersos em soluções simples.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJETOS ========== -->
+        <section id="projetos" class="secao">
+            <p class="rotulo">02 · Projetos</p>
+            <h2>Projetos web</h2>
+
+            <!-- Grelha do Bootstrap: 1 coluna no telemóvel, 3 colunas no computador -->
+            <div class="row g-4 mt-2">
+                <div class="col-12 col-md-4">
+                    <div class="cartao h-100">
+                        <p class="icone">&lt;/&gt;</p>
+                        <h3>Loja Travessia</h3>
+                        <p>Loja online de serviços para quem se muda do Brasil para Portugal: catálogo, comparador,
+                        campanha e carrinho calculado com JavaScript.</p>
+                        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="cartao h-100">
+                        <p class="icone">{ }</p>
+                        <h3>Portfólio digital</h3>
+                        <p>Esta landing page: responsiva, com menu e grelha do Bootstrap e interações em JavaScript.</p>
+                        <span class="chip">Bootstrap</span><span class="chip">JavaScript</span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="cartao h-100">
+                        <p class="icone">git</p>
+                        <h3>Manual GitHub</h3>
+                        <p>Manual de instruções para criar repositórios, branches, pull requests e publicar um site
+                        com o GitHub Pages.</p>
+                        <span class="chip">Git</span><span class="chip">GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== AUTOMAÇÃO E DADOS ========== -->
+        <section id="automacao" class="secao">
+            <p class="rotulo">03 · Automação e dados</p>
+            <h2>Problemas reais, soluções simples</h2>
+            <p class="nota">Projetos criados para uma empresa de instalação e assistência técnica.
+            Por confidencialidade, apresento apenas a descrição — sem dados de clientes.</p>
+
+            <div class="row g-4 mt-1">
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3>Reconciliação de pagamentos</h3>
+                        <p><span class="destaque-texto">Problema:</span> perceber que serviços realizados ainda não tinham sido pagos.</p>
+                        <p><span class="destaque-texto">Solução:</span> scripts em Python que cruzaram mais de 4.700 registos de
+                        serviços com as notas de encomenda e geraram ficheiros de controlo com as diferenças.</p>
+                        <span class="chip">Python</span><span class="chip">Excel</span><span class="chip">Dados</span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3>Organizador de rotas dos técnicos</h3>
+                        <p><span class="destaque-texto">Problema:</span> distribuir os serviços do dia por cerca de 15 técnicos.</p>
+                        <p><span class="destaque-texto">Solução:</span> automação com IA que reorganiza a agenda por zona e
+                        especialidade, respeitando a carga de cada técnico e o período prometido ao cliente.</p>
+                        <span class="chip">Automação</span><span class="chip">IA</span><span class="chip">Python</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== COMPETÊNCIAS ========== -->
+        <section id="competencias" class="secao">
+            <p class="rotulo">04 · Competências</p>
+            <h2>Competências</h2>
+
+            <div class="row g-4 mt-1">
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3 class="titulo-grupo">Linguagens</h3>
+                        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+                        <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C</span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3 class="titulo-grupo">Ferramentas</h3>
+                        <span class="chip">Bootstrap</span><span class="chip">Git e GitHub</span>
+                        <span class="chip">VS Code</span><span class="chip">Excel</span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3 class="titulo-grupo">Competências pessoais</h3>
+                        <span class="chip">Comunicação</span><span class="chip">Trabalho em equipa</span>
+                        <span class="chip">Organização</span><span class="chip">Pensamento analítico</span>
+                        <span class="chip">Adaptabilidade</span>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3 class="titulo-grupo">Áreas de interesse</h3>
+                        <span class="chip">Automação de processos</span><span class="chip">Análise de dados</span>
+                        <span class="chip">IA aplicada</span><span class="chip">Desenvolvimento web</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fileira de ícones das tecnologias (biblioteca Devicon) -->
+            <div class="icones-tec" aria-label="Tecnologias">
+                <i class="devicon-html5-plain" title="HTML5"></i>
+                <i class="devicon-css3-plain" title="CSS3"></i>
+                <i class="devicon-javascript-plain" title="JavaScript"></i>
+                <i class="devicon-python-plain" title="Python"></i>
+                <i class="devicon-mysql-plain" title="SQL"></i>
+                <i class="devicon-bootstrap-plain" title="Bootstrap"></i>
+                <i class="devicon-git-plain" title="Git"></i>
+                <i class="devicon-github-original" title="GitHub"></i>
+                <i class="devicon-vscode-plain" title="VS Code"></i>
+            </div>
+        </section>
+
+        <!-- ========== COLABORAÇÃO ========== -->
+        <section id="colaboracao" class="secao">
+            <p class="rotulo">05 · Colaboração</p>
+            <h2>Colaboração em projetos</h2>
+
+            <div class="row g-4 mt-1">
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3>Monitorização de idosos</h3>
+                        <p>Trabalho de grupo sobre um ecossistema tecnológico para acompanhar pessoas idosas e
+                        apoiar familiares e cuidadores.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="cartao h-100">
+                        <h3>Modelos de desenvolvimento</h3>
+                        <p>Trabalho de grupo sobre modelos de desenvolvimento de software (Cascata, V e Espiral).
+                        A minha parte foi o Modelo em V.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACTO ========== -->
+        <section id="contacto" class="secao">
+            <p class="rotulo">06 · Contacto</p>
+            <h2>Vamos conversar?</h2>
+            <p class="nota">Tem uma ideia ou uma oportunidade? Deixe-me uma mensagem.</p>
+
+            <!-- novalidate: a validação é feita pelo nosso JavaScript (js/script.js) -->
+            <form id="form-contacto" class="formulario" novalidate>
+                <div class="row g-3">
+                    <div class="col-12 col-md-6">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input type="text" id="nome" name="nome" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="col-12">
+                        <label for="mensagem" class="form-label">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" class="form-control" rows="4" required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-dourado mt-3">Enviar mensagem &rarr;</button>
+                <p id="resposta-form" class="mt-3" role="status"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="rodape">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <p class="mb-0">&copy; <span id="ano-atual">2026</span> Quetlelin Andrade</p>
+            <a href="https://github.com/quetlelin-andrade" target="_blank" rel="noopener">
+                <i class="devicon-github-original"></i> github.com/quetlelin-andrade
+            </a>
+        </div>
+    </footer>
+
+    <!-- Botão "voltar ao topo": aparece quando se desce a página (js/script.js) -->
+    <a href="#topo" id="btn-topo" class="btn-topo" aria-label="Voltar ao topo">&uarr;</a>
+
+    <!-- JavaScript: primeiro o do Bootstrap, depois o nosso -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
